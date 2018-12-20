@@ -1,0 +1,1 @@
+First day.  Just getting projects initialized in a mono repo.  Planning out the pieces and getting stuff setup.
